@@ -1,0 +1,23 @@
+# 1. Create project folder
+mkdir competitive-intel-agent && cd competitive-intel-agent
+
+# 2. Create virtual environment
+python -m venv venv
+source venv/bin/activate        # Mac/Linux
+venv\Scripts\activate           # Windows
+
+# 3. Install dependencies
+pip install -r requirements.txt
+playwright install chromium
+
+# 4. Fill in your .env file
+#    GOOGLE_API_KEY  → aistudio.google.com/app/apikey
+#    UPSTASH_REDIS_URL + TOKEN → console.upstash.com
+#    RESEND_API_KEY  → resend.com/api-keys
+#    RECIPIENT_EMAIL → your gmail
+
+# 5. Create empty __init__ files
+touch agent/__init__.py storage/__init__.py delivery/__init__.py
+
+# 6. Run it
+python main.py

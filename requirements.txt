@@ -1,0 +1,11 @@
+google-genai
+langchain-google-genai
+langchain-core
+langgraph
+playwright
+beautifulsoup4
+upstash-redis
+apscheduler
+resend
+httpx
+python-dotenv
